@@ -1,0 +1,8 @@
+# Permanent redirects for extensionless service URLs.
+# Cloudflare Workers static assets otherwise answer these with a 307.
+/services /services/ 301
+/siding /siding/ 301
+/decks /decks/ 301
+/bathroom-remodeling /bathroom-remodeling/ 301
+/fences /fences/ 301
+/handyman /handyman/ 301
