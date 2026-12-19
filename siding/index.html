@@ -249,6 +249,12 @@
     .steps li::before { content: counter(step); flex-shrink: 0; font-family: 'Bebas Neue', sans-serif; font-size: 2rem; color: var(--gold); line-height: 1; width: 2rem; }
     .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
     .photo-placeholder { min-height: 260px; border: 1px dashed rgba(201,168,76,0.5); background: var(--steel); display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; color: var(--gold); font-family: 'Barlow Condensed', sans-serif; letter-spacing: 0.1em; text-transform: uppercase; }
+    .photo-caption { font-size: 0.9rem; color: var(--gray); margin-top: 0.6rem; }
+    .content-section .portfolio-project { margin-bottom: 3rem; }
+    .content-section .portfolio-project:last-child { margin-bottom: 0; }
+    .siding-gallery .portfolio-img-wrap img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center center; }
+    .siding-gallery .portfolio-img-wrap.portrait img { width: 100%; height: auto; max-height: none; aspect-ratio: 3 / 4; object-fit: cover; object-position: center center; }
+    .siding-gallery-featured { max-width: 860px; }
     .faq { max-width: 820px; }
     .faq h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.35rem; letter-spacing: 0.04em; color: var(--white); margin: 1.8rem 0 0.5rem; }
     .faq p { color: var(--light-gray); line-height: 1.7; }
@@ -258,7 +264,13 @@
     .cta-actions { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
     .breadcrumb { font-size: 0.85rem; color: var(--gray); margin-bottom: 1.2rem; }
     .breadcrumb a { color: var(--gold); text-decoration: none; }
-    @media (max-width: 900px) { .page-hero { padding: 110px 1.5rem 3rem; } .content-section, .cta-band { padding: 4rem 1.5rem; } }
+    @media (max-width: 900px) {
+      .page-hero { padding: 110px 1.5rem 3rem; }
+      .content-section, .cta-band { padding: 4rem 1.5rem; }
+      .siding-gallery .portfolio-img-wrap img,
+      .siding-gallery .portfolio-img-wrap.portrait img,
+      .siding-gallery .portfolio-img-wrap.tall img { height: auto; }
+    }
     @media (min-width: 1100px) { .page-hero, .content-section, .cta-band { padding-left: 5rem; padding-right: 5rem; } }
   </style>
 
@@ -369,6 +381,59 @@
       <li>Complete installation or repairs, including necessary trim and finishing.</li>
       <li>Final walkthrough to ensure everything meets expectations.</li>
     </ol>
+  </section>
+
+  <section class="content-section">
+    <div class="section-label">Our Work</div>
+    <h2 class="section-title">Vinyl to James Hardie Fiber Cement Siding</h2>
+    <div class="portfolio-project siding-gallery">
+      <div class="portfolio-label">Back Bay-Window Elevation</div>
+      <div class="portfolio-grid-2">
+        <div>
+          <div class="portfolio-img-wrap">
+            <div class="before-after-tag">Before</div>
+            <img src="/images/siding-bay-before.webp" width="1600" height="1200" decoding="async" loading="lazy" alt="Before: existing vinyl siding on the back bay-window elevation" />
+          </div>
+          <p class="photo-caption">Before — existing vinyl siding on the back bay-window elevation</p>
+        </div>
+        <div>
+          <div class="portfolio-img-wrap">
+            <div class="before-after-tag after">After</div>
+            <img src="/images/siding-bay-after.webp" width="1600" height="1200" decoding="async" loading="lazy" alt="After: new James Hardie fiber cement siding and trim on the same back bay-window elevation" />
+          </div>
+          <p class="photo-caption">After — new James Hardie fiber cement siding and trim on the same back bay-window elevation</p>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-project siding-gallery">
+      <div class="portfolio-label">Side Wall</div>
+      <div class="portfolio-grid-2">
+        <div>
+          <div class="portfolio-img-wrap portrait">
+            <div class="before-after-tag">Before</div>
+            <img src="/images/siding-sidewall-before.webp" width="1200" height="1600" decoding="async" loading="lazy" alt="Before: existing vinyl siding along the side wall from the brick corner" />
+          </div>
+          <p class="photo-caption">Before — existing vinyl siding along the side wall from the brick corner</p>
+        </div>
+        <div>
+          <div class="portfolio-img-wrap portrait">
+            <div class="before-after-tag after">After</div>
+            <img src="/images/siding-sidewall-after.webp" width="1200" height="1600" decoding="async" loading="lazy" alt="After: new James Hardie fiber cement siding along the same side wall meeting the brick corner" />
+          </div>
+          <p class="photo-caption">After — new James Hardie fiber cement siding along the same side wall meeting the brick corner</p>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-project siding-gallery">
+      <div class="portfolio-label">Patio Elevation</div>
+      <div class="siding-gallery-featured">
+        <div class="portfolio-img-wrap">
+          <div class="before-after-tag after">After</div>
+          <img src="/images/siding-patio-after.webp" width="1600" height="1200" decoding="async" loading="lazy" alt="After: finished James Hardie fiber cement siding and window trim on the patio elevation" />
+        </div>
+        <p class="photo-caption">After — finished fiber cement siding and window trim along the patio</p>
+      </div>
+    </div>
   </section>
 
   <section class="content-section">
